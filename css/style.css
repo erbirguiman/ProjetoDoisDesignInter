@@ -17,10 +17,10 @@ body {
     gap: 15px;
 }
 .logo {
-    width: 100px;      /* aumenta o tamanho */
-    height: 100px;     /* deixa proporcional */
-    border-radius: 50%; /* deixa redondo */
-    object-fit: cover;  /* evita distorção */
+    width: 100px;      
+    height: 100px;     
+    border-radius: 50%; 
+    object-fit: cover;  
 }
 
 
@@ -57,8 +57,7 @@ nav a {
 .imagem-central img {
     width: 100%;
     max-width: 900px;
-    border-radius: 10px;  /* controla o tamanho máximo */
-}
+    border-radius: 10px;  
 
 .galeria {
     justify-content: center;
